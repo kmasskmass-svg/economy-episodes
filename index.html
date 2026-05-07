@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سلسلة الاقتصاد والتدبير لا الاسراف والتقتير</title>
+    
+    <!-- مكتبة Tailwind CSS للتصميم -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- مكتبة FontAwesome للأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- خط 'تجوّل' العربي من جوجل -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap');
+        
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: #f3f4f6;
+            background-image: radial-gradient(#e5e7eb 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        
+        /* تأثيرات حركية للأزرار */
+        .link-card {
+            transition: all 0.3s ease;
+        }
+        .link-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+            border-color: #ef4444; /* لون أحمر خفيف عند التمرير يتماشى مع يوتيوب */
+        }
+    </style>
+</head>
+<body class="min-h-screen flex justify-center py-10 px-4">
+
+    <!-- الحاوية الرئيسية (بحجم شاشة الجوال) -->
+    <div class="w-full max-w-md">
+        
+        <!-- القسم العلوي: الصورة الشخصية والعنوان -->
+        <header class="text-center mb-8">
+            <!-- الصورة الشخصية (يمكنك تغيير الرابط أسفله بصورتك) -->
+            <div class="relative inline-block">
+                <img src="https://ui-avatars.com/api/?name=الاقتصاد&background=ef4444&color=fff&size=150&font-family=Tajawal" 
+                     alt="صورة العرض" 
+                     class="w-28 h-28 rounded-full border-4 border-white shadow-lg object-cover mx-auto">
+                <div class="absolute bottom-1 left-1 bg-red-600 text-white rounded-full w-8 h-8 flex items-center justify-center border-2 border-white shadow-sm">
+                    <i class="fab fa-youtube text-sm"></i>
+                </div>
+            </div>
+            
+            <h1 class="text-2xl font-bold mt-4 text-gray-800">سلسلة الاقتصاد والتدبير لا الاسراف والتقتير</h1>
+            <p class="text-gray-500 mt-2 text-sm leading-relaxed">
+                أهلاً بك! اختر الحلقة التي تود مشاهدتها من القائمة أدناه، ولا تنسَ الاشتراك في القناة. 👇
+            </p>
+        </header>
+
+        <!-- قسم الروابط (الحلقات) -->
+        <main class="space-y-4">
+
+            <!-- ================= الحلقة 1 ================= -->
+            <a href="https://youtu.be/5zyYEomuWNQ?si=xwIOHNhf8w3kd5nK" target="_blank" class="link-card block bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex items-center justify-between group">
+                <div class="flex items-center gap-4">
+                    <div class="bg-red-50 text-red-500 rounded-xl w-12 h-12 flex items-center justify-center group-hover:bg-red-500 group-hover:text-white transition-colors duration-300">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-bold text-gray-800 text-lg">أداة تقييد الصرف والانفاق</h2>
+                        <p class="text-gray-500 text-xs mt-1">شاهد الحلقة الآن</p>
+                    </div>
+                </div>
+                <i class="fas fa-chevron-left text-gray-300 group-hover:text-red-500 transition-colors"></i>
+            </a>
+
+            <!-- ================= الحلقة 2 ================= -->
+            <a href="https://youtu.be/mK3sIE07hNM?si=gZq4UBg45KHgGNRC" target="_blank" class="link-card block bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex items-center justify-between group">
+                <div class="flex items-center gap-4">
+                    <div class="bg-red-50 text-red-500 rounded-xl w-12 h-12 flex items-center justify-center group-hover:bg-red-500 group-hover:text-white transition-colors duration-300">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-bold text-gray-800 text-lg">اللقاء الثاني</h2>
+                        <p class="text-gray-500 text-xs mt-1">شاهد الحلقة الآن</p>
+                    </div>
+                </div>
+                <i class="fas fa-chevron-left text-gray-300 group-hover:text-red-500 transition-colors"></i>
+            </a>
+
+            <!-- ================= الحلقة 3 ================= -->
+            <a href="https://youtu.be/c9BduGEPNxE?si=pgBP91T1kmvAjg5y" target="_blank" class="link-card block bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex items-center justify-between group">
+                <div class="flex items-center gap-4">
+                    <div class="bg-red-50 text-red-500 rounded-xl w-12 h-12 flex items-center justify-center group-hover:bg-red-500 group-hover:text-white transition-colors duration-300">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-bold text-gray-800 text-lg">اللقاء الثالث</h2>
+                        <p class="text-gray-500 text-xs mt-1">شاهد الحلقة الآن</p>
+                    </div>
+                </div>
+                <i class="fas fa-chevron-left text-gray-300 group-hover:text-red-500 transition-colors"></i>
+            </a>
+
+            <!-- ================= الحلقة 4 ================= -->
+            <a href="https://youtu.be/uDWaeCJWF8Q?si=Akrxoaa6ibftey05" target="_blank" class="link-card block bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex items-center justify-between group">
+                <div class="flex items-center gap-4">
+                    <div class="bg-red-50 text-red-500 rounded-xl w-12 h-12 flex items-center justify-center group-hover:bg-red-500 group-hover:text-white transition-colors duration-300">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-bold text-gray-800 text-lg">قواعد في الاقتصاد والتدبير</h2>
+                        <p class="text-gray-500 text-xs mt-1">شاهد الحلقة الآن</p>
+                    </div>
+                </div>
+                <i class="fas fa-chevron-left text-gray-300 group-hover:text-red-500 transition-colors"></i>
+            </a>
+
+            <!-- ================= الحلقة 5 ================= -->
+            <a href="https://youtu.be/sacvDo_vG5w?si=YXO6nOkRVXvX4G9m" target="_blank" class="link-card block bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex items-center justify-between group">
+                <div class="flex items-center gap-4">
+                    <div class="bg-red-50 text-red-500 rounded-xl w-12 h-12 flex items-center justify-center group-hover:bg-red-500 group-hover:text-white transition-colors duration-300">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-bold text-gray-800 text-lg">القاعدة الأولى</h2>
+                        <p class="text-gray-500 text-xs mt-1">شاهد الحلقة الآن</p>
+                    </div>
+                </div>
+                <i class="fas fa-chevron-left text-gray-300 group-hover:text-red-500 transition-colors"></i>
+            </a>
+
+            <!-- ================= الحلقة 6 ================= -->
+            <a href="https://youtu.be/t4WrLdUL6tI?si=niX1oxzm2k7d2BHM" target="_blank" class="link-card block bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex items-center justify-between group">
+                <div class="flex items-center gap-4">
+                    <div class="bg-red-50 text-red-500 rounded-xl w-12 h-12 flex items-center justify-center group-hover:bg-red-500 group-hover:text-white transition-colors duration-300">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-bold text-gray-800 text-lg">القاعدة الثانية</h2>
+                        <p class="text-gray-500 text-xs mt-1">شاهد الحلقة الآن</p>
+                    </div>
+                </div>
+                <i class="fas fa-chevron-left text-gray-300 group-hover:text-red-500 transition-colors"></i>
+            </a>
+
+            <!-- ================= الحلقة 7 ================= -->
+            <a href="https://youtu.be/G85H8V8T-oQ?si=VVGPvKfA0yDrW8xE" target="_blank" class="link-card block bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex items-center justify-between group">
+                <div class="flex items-center gap-4">
+                    <div class="bg-red-50 text-red-500 rounded-xl w-12 h-12 flex items-center justify-center group-hover:bg-red-500 group-hover:text-white transition-colors duration-300">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-bold text-gray-800 text-lg">القاعدة الثالثة</h2>
+                        <p class="text-gray-500 text-xs mt-1">شاهد الحلقة الآن</p>
+                    </div>
+                </div>
+                <i class="fas fa-chevron-left text-gray-300 group-hover:text-red-500 transition-colors"></i>
+            </a>
+
+            <!-- ================= الحلقة 8 ================= -->
+            <a href="https://youtu.be/sB5POzwb6sQ?si=XDRLbSjAXTjD7M9j" target="_blank" class="link-card block bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex items-center justify-between group">
+                <div class="flex items-center gap-4">
+                    <div class="bg-red-50 text-red-500 rounded-xl w-12 h-12 flex items-center justify-center group-hover:bg-red-500 group-hover:text-white transition-colors duration-300">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-bold text-gray-800 text-lg">القاعدة الرابعة</h2>
+                        <p class="text-gray-500 text-xs mt-1">شاهد الحلقة الآن</p>
+                    </div>
+                </div>
+                <i class="fas fa-chevron-left text-gray-300 group-hover:text-red-500 transition-colors"></i>
+            </a>
+
+            <!-- ================= الحلقة 9 ================= -->
+            <a href="https://youtu.be/XlM1kUu-ieM?si=Ux2u-DbfuqKyIWMC" target="_blank" class="link-card block bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex items-center justify-between group">
+                <div class="flex items-center gap-4">
+                    <div class="bg-red-50 text-red-500 rounded-xl w-12 h-12 flex items-center justify-center group-hover:bg-red-500 group-hover:text-white transition-colors duration-300">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-bold text-gray-800 text-lg">القاعدة الخامسة</h2>
+                        <p class="text-gray-500 text-xs mt-1">شاهد الحلقة الآن</p>
+                    </div>
+                </div>
+                <i class="fas fa-chevron-left text-gray-300 group-hover:text-red-500 transition-colors"></i>
+            </a>
+
+            <!-- ================= الحلقة 10 ================= -->
+            <a href="https://youtu.be/sHt_7BiKfDA?si=5yuhTx1_znempdv-" target="_blank" class="link-card block bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex items-center justify-between group">
+                <div class="flex items-center gap-4">
+                    <div class="bg-red-50 text-red-500 rounded-xl w-12 h-12 flex items-center justify-center group-hover:bg-red-500 group-hover:text-white transition-colors duration-300">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-bold text-gray-800 text-lg">القاعدة السادسة</h2>
+                        <p class="text-gray-500 text-xs mt-1">شاهد الحلقة الآن</p>
+                    </div>
+                </div>
+                <i class="fas fa-chevron-left text-gray-300 group-hover:text-red-500 transition-colors"></i>
+            </a>
+
+            <!-- ================= الحلقة 11 ================= -->
+            <a href="https://youtu.be/nOEGs9r4wiU?si=mfEJe4RPsgcbV8ZY" target="_blank" class="link-card block bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex items-center justify-between group">
+                <div class="flex items-center gap-4">
+                    <div class="bg-red-50 text-red-500 rounded-xl w-12 h-12 flex items-center justify-center group-hover:bg-red-500 group-hover:text-white transition-colors duration-300">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-bold text-gray-800 text-lg">القاعدة السابعة</h2>
+                        <p class="text-gray-500 text-xs mt-1">شاهد الحلقة الآن</p>
+                    </div>
+                </div>
+                <i class="fas fa-chevron-left text-gray-300 group-hover:text-red-500 transition-colors"></i>
+            </a>
+
+            <!-- ================= الحلقة 12 ================= -->
+            <a href="https://youtu.be/YiB_XHosdwo?si=fYFsS69KKbwawRpM" target="_blank" class="link-card block bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex items-center justify-between group">
+                <div class="flex items-center gap-4">
+                    <div class="bg-red-50 text-red-500 rounded-xl w-12 h-12 flex items-center justify-center group-hover:bg-red-500 group-hover:text-white transition-colors duration-300">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-bold text-gray-800 text-lg">القاعدة الثامنة</h2>
+                        <p class="text-gray-500 text-xs mt-1">شاهد الحلقة الآن</p>
+                    </div>
+                </div>
+                <i class="fas fa-chevron-left text-gray-300 group-hover:text-red-500 transition-colors"></i>
+            </a>
+
+            <!-- ================= رابط قائمة التشغيل كاملة ================= -->
+            <a href="https://www.youtube.com/watch?v=5zyYEomuWNQ&list=PL3fDVX9nBiENaH4s5gHIfvSNlpRxz-8sd&pp=sAgC" target="_blank" class="link-card block bg-gray-800 p-4 rounded-2xl shadow-sm border border-gray-700 flex items-center justify-between group mt-6">
+                <div class="flex items-center gap-4">
+                    <div class="bg-gray-700 text-white rounded-xl w-12 h-12 flex items-center justify-center group-hover:bg-white group-hover:text-gray-800 transition-colors duration-300">
+                        <i class="fas fa-list"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-bold text-white text-lg">تشغيل كل الحلقات</h2>
+                        <p class="text-gray-400 text-xs mt-1">رابط قائمة التشغيل (Playlist)</p>
+                    </div>
+                </div>
+                <i class="fas fa-chevron-left text-gray-500 group-hover:text-white transition-colors"></i>
+            </a>
+
+        </main>
+
+        <!-- القسم السفلي -->
+        <footer class="mt-12 text-center">
+            <p class="text-xs text-gray-400 font-medium">
+                © <span id="year"></span> جميع الحقوق محفوظة
+            </p>
+        </footer>
+
+    </div>
+
+    <!-- كود بسيط لتحديث السنة في الأسفل تلقائياً -->
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
